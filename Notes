@@ -1,0 +1,38 @@
+css:
+
+    img: object-fit: cover; is for fit picture in proper frame.
+
+    choices: display: flex; to set in single line.
+             justify-content: center; to set in center.
+             align-items: center; to set items in center.
+             gap: 3rem; to give gap bw all images
+             margin-top: 5rem; for gave margin from toop div.
+
+    choice:hover:
+                cursor: pointer; for when hover img then cursor change: 
+
+        
+    #msg: display:inline for jitna text h utne me hi border or bg color aaye.
+
+
+js: we hve to use small task divide into each function which called module 
+    why we use array to store r,p,s.
+    ans = ther is no straight forward trick too get random string from js.
+    but there is a random function used to get string.
+    eg. Math.random();
+    but we can get random number from array, therefore now we can get index no. as an string value from an array.
+    if we can type Math.random() *3 in console then we can get op like the smaller number of less than 3 comes from 0 to 2 index no.(0,1,2)
+    if we want to mul 10 then it will use 0 to 9 index.
+
+    we can use Math.floor(Math.random() * 10) for get only value before point eg. 0,1,2,3etccc.
+    no decimal values are there in this formula.
+
+    ex: Math.floor(Math.random() * 3); for get 0,1,2 index randomly.
+
+
+
+    loop:if(userChoice === "rock") { //if user choose rock then....
+        //scissors, paper
+      userWin = compChoice === "paper" ? false : true; // if comp chose paper than user lost then its condition was false and 2nd cond(comp) will true.
+                                     //  paper :scissor;
+    
